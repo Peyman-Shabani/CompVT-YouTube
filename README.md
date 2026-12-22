@@ -6,6 +6,7 @@ The PyTorch code from the videos on the [CompVT YouTube channel](https://www.you
 
 | Topic | Video | Code |
 |---|---|---|
+| [Batch and Layer Normalization](#batch-and-layer-normalization) | Coming soon | [Open](./Normalization%20in%20PyTorch/code) |
 | [Dropout](#dropout) | [Watch](https://www.youtube.com/watch?v=q-JfagZlIbM) | [Open](./Dropout%20in%20PyTorch/code) |
 | [Physics + AI](#physics--ai) | [Watch](https://www.youtube.com/watch?v=mcbL6Q6dSK0) | [Open](./Physics%20%2B%20AI%20in%20PyTorch/code) |
 | [Graph Neural Networks (GNNs)](#graph-neural-networks-gnns) | [Watch](https://www.youtube.com/watch?v=2qNnj2SaoiY) | [Open](./Graph%20Neural%20Networks%20in%20PyTorch/code) |
@@ -40,6 +41,18 @@ Good to know:
 - A GPU is not required. Many scripts use one automatically if it is available.
 - The datasets (MNIST and Cora) are downloaded automatically on the first run.
 - The numbers can differ slightly from the videos, depending on the computer and the PyTorch version.
+
+## Batch and Layer Normalization
+
+Batch normalization and layer normalization, written from scratch and compared with PyTorch. In the main test, a network with 10 hidden layers learns nothing without them.
+
+| File | What it does |
+|---|---|
+| [`fading.py`](./Normalization%20in%20PyTorch/code/fading.py) | shows how the differences between digits fade, layer after layer |
+| [`my_norm.py`](./Normalization%20in%20PyTorch/code/my_norm.py) | batch norm and layer norm from scratch, compared with PyTorch |
+| [`train_norm.py`](./Normalization%20in%20PyTorch/code/train_norm.py) | trains three deep networks: no normalization, batch norm and layer norm |
+| [`batch_size.py`](./Normalization%20in%20PyTorch/code/batch_size.py) | tests both methods with small and large batches |
+| [`eval_bug.py`](./Normalization%20in%20PyTorch/code/eval_bug.py) | what happens when `net.eval()` is forgotten (run `train_norm.py` first) |
 
 ## Dropout
 
