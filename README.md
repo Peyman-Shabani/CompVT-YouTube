@@ -120,7 +120,7 @@ Two networks compete: one makes fakes, the other tries to spot them. Built first
 
 ## More
 
-New videos about machine learning and deep learning, short and long, are on [YouTube](https://www.youtube.com/@CompVT). Questions and ideas are welcome in the comments of each video.
+New videos about machine learning and deep learning are on [YouTube](https://www.youtube.com/@CompVT). Questions and ideas are welcome in the comments of each video.
 
 ---
 
