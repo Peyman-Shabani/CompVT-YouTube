@@ -1,0 +1,114 @@
+# CompVT: Machine Learning, Explained Visually
+
+The PyTorch code from the videos on the [CompVT YouTube channel](https://www.youtube.com/@CompVT). Each folder belongs to one video. Most scripts draw **live plots**, so the training can be watched while it runs.
+
+## Videos and code
+
+| Topic | Video | Code |
+|---|---|---|
+| [Dropout](#dropout) | [Watch](https://www.youtube.com/watch?v=q-JfagZlIbM) | [Open](./Dropout%20in%20PyTorch/code) |
+| [Physics + AI](#physics--ai) | [Watch](https://www.youtube.com/watch?v=mcbL6Q6dSK0) | [Open](./Physics%20%2B%20AI%20in%20PyTorch/code) |
+| [Graph Neural Networks (GNNs)](#graph-neural-networks-gnns) | [Watch](https://www.youtube.com/watch?v=2qNnj2SaoiY) | [Open](./Graph%20Neural%20Networks%20in%20PyTorch/code) |
+| [L1 and L2 Regularization](#l1-and-l2-regularization) | [Watch](https://www.youtube.com/watch?v=_WlquWalkSA) | [Open](./L1%20and%20L2%20Regularization%20in%20PyTorch/code) |
+| [Generative Adversarial Networks (GANs)](#generative-adversarial-networks-gans) | [Watch](https://www.youtube.com/watch?v=PYb9FB6EEJg) | [Open](./GANs%20from%20Scratch%20in%20PyTorch/code) |
+
+## How to run
+
+**1. Download the code**
+
+```bash
+git clone https://github.com/Peyman-Shabani/CompVT-YouTube.git
+cd CompVT-YouTube
+```
+
+**2. Install the packages**
+
+```bash
+pip install torch torchvision matplotlib numpy scikit-learn networkx
+```
+
+**3. Run a script from its folder**
+
+```bash
+cd "Dropout in PyTorch/code"
+python my_dropout.py
+```
+
+Good to know:
+
+- Keep all the files of a folder together. `live_style.py` holds the colours of the plots, and most scripts need it.
+- A GPU is not required. Many scripts use one automatically if it is available.
+- The datasets (MNIST and Cora) are downloaded automatically on the first run.
+- The numbers can differ slightly from the videos, depending on the computer and the PyTorch version.
+
+## Dropout
+
+<a href="https://www.youtube.com/watch?v=q-JfagZlIbM"><img src="https://img.youtube.com/vi/q-JfagZlIbM/maxresdefault.jpg" alt="Video: Dropout" width="480"></a>
+
+Dropout, written from scratch and tested: which dropout rate works best, when it stops helping, and how Monte Carlo dropout shows how sure a network is.
+
+| File | What it does |
+|---|---|
+| [`my_dropout.py`](./Dropout%20in%20PyTorch/code/my_dropout.py) | dropout from scratch, compared with `nn.Dropout` |
+| [`train_dropout.py`](./Dropout%20in%20PyTorch/code/train_dropout.py) | trains a network with and without dropout on 1,000 digits |
+| [`compare.py`](./Dropout%20in%20PyTorch/code/compare.py) | compares five dropout rates; the number of training digits can be changed, e.g. `python compare.py 10000` |
+| [`eval_bug.py`](./Dropout%20in%20PyTorch/code/eval_bug.py) | forgetting `net.eval()`, and Monte Carlo dropout (run `train_dropout.py` first) |
+
+## Physics + AI
+
+<a href="https://www.youtube.com/watch?v=mcbL6Q6dSK0"><img src="https://img.youtube.com/vi/mcbL6Q6dSK0/maxresdefault.jpg" alt="Video: Physics + AI" width="480"></a>
+
+A simple physics formula leaves things out. A neural network learns only the missing part, for the path of a thrown ball.
+
+| File | What it does |
+|---|---|
+| [`throws.py`](./Physics%20%2B%20AI%20in%20PyTorch/code/throws.py) | simulates the throws, with gravity and air resistance |
+| [`learn_gap.py`](./Physics%20%2B%20AI%20in%20PyTorch/code/learn_gap.py) | learns the whole path, or only the gap between the formula and reality |
+| [`learn_force.py`](./Physics%20%2B%20AI%20in%20PyTorch/code/learn_force.py) | learns the missing force inside the physics |
+| [`compare.py`](./Physics%20%2B%20AI%20in%20PyTorch/code/compare.py) | compares all the methods on new and on faster throws |
+
+## Graph Neural Networks (GNNs)
+
+<a href="https://www.youtube.com/watch?v=2qNnj2SaoiY"><img src="https://img.youtube.com/vi/2qNnj2SaoiY/maxresdefault.jpg" alt="Video: Graph Neural Networks (GNNs)" width="480"></a>
+
+A graph neural network from scratch: first one layer by hand, then a club of 34 members, then 2,708 research papers and their citations.
+
+| File | What it does |
+|---|---|
+| [`message_passing.py`](./Graph%20Neural%20Networks%20in%20PyTorch/code/message_passing.py) | one layer by hand, on a tiny graph |
+| [`gnn.py`](./Graph%20Neural%20Networks%20in%20PyTorch/code/gnn.py) | the graph layer, the network and the data loader (used by the other files) |
+| [`karate_club.py`](./Graph%20Neural%20Networks%20in%20PyTorch/code/karate_club.py) | predicts the two sides of Zachary's karate club from 2 labelled members |
+| [`cora_papers.py`](./Graph%20Neural%20Networks%20in%20PyTorch/code/cora_papers.py) | predicts the topics of the Cora papers from 140 labelled ones |
+| [`layers.py`](./Graph%20Neural%20Networks%20in%20PyTorch/code/layers.py) | tests how many layers work best |
+
+## L1 and L2 Regularization
+
+<a href="https://www.youtube.com/watch?v=_WlquWalkSA"><img src="https://img.youtube.com/vi/_WlquWalkSA/maxresdefault.jpg" alt="Video: L1 and L2 Regularization" width="480"></a>
+
+Two penalties that reduce overfitting. L2 makes the weights small, and L1 sets many of them to exactly zero.
+
+| File | What it does |
+|---|---|
+| [`fit_curve.py`](./L1%20and%20L2%20Regularization%20in%20PyTorch/code/fit_curve.py) | fits a curve to 10 noisy points, with L2 |
+| [`find_inputs.py`](./L1%20and%20L2%20Regularization%20in%20PyTorch/code/find_inputs.py) | finds the 5 useful inputs among 100, with L1 |
+| [`digits_net.py`](./L1%20and%20L2%20Regularization%20in%20PyTorch/code/digits_net.py) | both penalties in a small neural network for handwritten digits |
+
+## Generative Adversarial Networks (GANs)
+
+<a href="https://www.youtube.com/watch?v=PYb9FB6EEJg"><img src="https://img.youtube.com/vi/PYb9FB6EEJg/maxresdefault.jpg" alt="Video: Generative Adversarial Networks (GANs)" width="480"></a>
+
+Two networks compete: one makes fakes, the other tries to spot them. Built first for 2-D points, then for handwritten digits.
+
+| File | What it does |
+|---|---|
+| [`gan_toy.py`](./GANs%20from%20Scratch%20in%20PyTorch/code/gan_toy.py) | a GAN that learns 8 clusters of points |
+| [`gan_digits.py`](./GANs%20from%20Scratch%20in%20PyTorch/code/gan_digits.py) | a GAN that learns to draw handwritten digits |
+| [`check_digits.py`](./GANs%20from%20Scratch%20in%20PyTorch/code/check_digits.py) | checks if the fakes are copies, and if all ten digits appear (run `gan_digits.py` first) |
+
+## More
+
+New videos about machine learning and deep learning, short and long, are on [YouTube](https://www.youtube.com/@CompVT). Questions and ideas are welcome in the comments of each video.
+
+---
+
+Created by Peyman Shabani
