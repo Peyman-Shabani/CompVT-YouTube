@@ -6,6 +6,7 @@ The PyTorch code from the videos on the [CompVT YouTube channel](https://www.you
 
 | Topic | Video | Code |
 |---|---|---|
+| [Convolutional Neural Networks (CNNs)](#convolutional-neural-networks-cnns) | Coming soon | [Open](./Convolutional%20Neural%20Networks%20in%20PyTorch/code) |
 | [Batch and Layer Normalization](#batch-and-layer-normalization) | Coming soon | [Open](./Normalization%20in%20PyTorch/code) |
 | [Dropout](#dropout) | [Watch](https://www.youtube.com/watch?v=q-JfagZlIbM) | [Open](./Dropout%20in%20PyTorch/code) |
 | [Physics + AI](#physics--ai) | [Watch](https://www.youtube.com/watch?v=mcbL6Q6dSK0) | [Open](./Physics%20%2B%20AI%20in%20PyTorch/code) |
@@ -41,6 +42,20 @@ Good to know:
 - A GPU is not required. Many scripts use one automatically if it is available.
 - The datasets (MNIST and Cora) are downloaded automatically on the first run.
 - The numbers can differ slightly from the videos, depending on the computer and the PyTorch version.
+
+## Convolutional Neural Networks (CNNs)
+
+Convolution and max pooling, first by hand, then in a full network for handwritten digits. It is compared with a plain network, opened up to see what it learned, and tested on digits that have moved.
+
+| File | What it does |
+|---|---|
+| [`convolution.py`](./Convolutional%20Neural%20Networks%20in%20PyTorch/code/convolution.py) | slides a filter over a picture by hand, compared with PyTorch |
+| [`pooling.py`](./Convolutional%20Neural%20Networks%20in%20PyTorch/code/pooling.py) | ReLU and max pooling on a real digit |
+| [`networks.py`](./Convolutional%20Neural%20Networks%20in%20PyTorch/code/networks.py) | the plain and the convolutional network (used by the other files); run it to see the shape after every layer |
+| [`train_cnn.py`](./Convolutional%20Neural%20Networks%20in%20PyTorch/code/train_cnn.py) | trains both networks and counts their mistakes |
+| [`look_inside.py`](./Convolutional%20Neural%20Networks%20in%20PyTorch/code/look_inside.py) | shows the feature maps of both layers (run `train_cnn.py` first) |
+| [`shift_test.py`](./Convolutional%20Neural%20Networks%20in%20PyTorch/code/shift_test.py) | moves the test digits and counts the mistakes again (run `train_cnn.py` first) |
+| [`train_moved.py`](./Convolutional%20Neural%20Networks%20in%20PyTorch/code/train_moved.py) | trains the convolutional network with moved digits |
 
 ## Batch and Layer Normalization
 
