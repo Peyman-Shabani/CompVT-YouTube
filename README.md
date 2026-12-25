@@ -6,6 +6,7 @@ The PyTorch code from the videos on the [CompVT YouTube channel](https://www.you
 
 | Topic | Video | Code |
 |---|---|---|
+| [Decision Trees, Random Forests and Boosting](#decision-trees-random-forests-and-boosting) | Coming soon | [Open](./Decision%20Trees%2C%20Random%20Forests%20and%20Boosting%20in%20Python/code) |
 | [Convolutional Neural Networks (CNNs)](#convolutional-neural-networks-cnns) | Coming soon | [Open](./Convolutional%20Neural%20Networks%20in%20PyTorch/code) |
 | [Batch and Layer Normalization](#batch-and-layer-normalization) | Coming soon | [Open](./Normalization%20in%20PyTorch/code) |
 | [Dropout](#dropout) | [Watch](https://www.youtube.com/watch?v=q-JfagZlIbM) | [Open](./Dropout%20in%20PyTorch/code) |
@@ -42,6 +43,18 @@ Good to know:
 - A GPU is not required. Many scripts use one automatically if it is available.
 - The datasets (MNIST and Cora) are downloaded automatically on the first run.
 - The numbers can differ slightly from the videos, depending on the computer and the PyTorch version.
+
+## Decision Trees, Random Forests and Boosting
+
+A decision tree written from scratch, and two ways to improve it with many trees: random forests, where the trees vote, and boosting, where each new tree fixes what is still wrong. All three are compared on real medical data.
+
+| File | What it does |
+|---|---|
+| [`fruit.py`](./Decision%20Trees%2C%20Random%20Forests%20and%20Boosting%20in%20Python/code/fruit.py) | makes the fruit data: size and sweetness of lemons and plums (used by the other files) |
+| [`tree.py`](./Decision%20Trees%2C%20Random%20Forests%20and%20Boosting%20in%20Python/code/tree.py) | finds the best question and grows a decision tree, from scratch |
+| [`forest.py`](./Decision%20Trees%2C%20Random%20Forests%20and%20Boosting%20in%20Python/code/forest.py) | a random forest: many different trees vote |
+| [`boosting.py`](./Decision%20Trees%2C%20Random%20Forests%20and%20Boosting%20in%20Python/code/boosting.py) | boosting: small trees added one after another, each one learning what is still missing |
+| [`compare.py`](./Decision%20Trees%2C%20Random%20Forests%20and%20Boosting%20in%20Python/code/compare.py) | compares one tree, a random forest and boosting on breast cancer data |
 
 ## Convolutional Neural Networks (CNNs)
 
