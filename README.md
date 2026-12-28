@@ -8,7 +8,7 @@ The PyTorch code from the videos on the [CompVT YouTube channel](https://www.you
 |---|---|---|
 | [Decision Trees, Random Forests and Boosting](#decision-trees-random-forests-and-boosting) | Coming soon | [Open](./Decision%20Trees%2C%20Random%20Forests%20and%20Boosting%20in%20Python/code) |
 | [Convolutional Neural Networks (CNNs)](#convolutional-neural-networks-cnns) | Coming soon | [Open](./Convolutional%20Neural%20Networks%20in%20PyTorch/code) |
-| [Batch and Layer Normalization](#batch-and-layer-normalization) | Coming soon | [Open](./Normalization%20in%20PyTorch/code) |
+| [Batch and Layer Normalization](#batch-and-layer-normalization) | [Watch](https://www.youtube.com/watch?v=LGP1lVD3YYU) | [Open](./Normalization%20in%20PyTorch/code) |
 | [Dropout](#dropout) | [Watch](https://www.youtube.com/watch?v=q-JfagZlIbM) | [Open](./Dropout%20in%20PyTorch/code) |
 | [Physics + AI](#physics--ai) | [Watch](https://www.youtube.com/watch?v=mcbL6Q6dSK0) | [Open](./Physics%20%2B%20AI%20in%20PyTorch/code) |
 | [Graph Neural Networks (GNNs)](#graph-neural-networks-gnns) | [Watch](https://www.youtube.com/watch?v=2qNnj2SaoiY) | [Open](./Graph%20Neural%20Networks%20in%20PyTorch/code) |
@@ -71,6 +71,8 @@ Convolution and max pooling, first by hand, then in a full network for handwritt
 | [`train_moved.py`](./Convolutional%20Neural%20Networks%20in%20PyTorch/code/train_moved.py) | trains the convolutional network with moved digits |
 
 ## Batch and Layer Normalization
+
+<a href="https://www.youtube.com/watch?v=LGP1lVD3YYU"><img src="https://img.youtube.com/vi/LGP1lVD3YYU/maxresdefault.jpg" alt="Video: Batch and Layer Normalization" width="480"></a>
 
 Batch normalization and layer normalization, written from scratch and compared with PyTorch. In the main test, a network with 10 hidden layers learns nothing without them.
 
