@@ -172,6 +172,12 @@ Two networks compete: one makes fakes, the other tries to spot them. Built first
 | [`gan_digits.py`](./GANs%20from%20Scratch%20in%20PyTorch/code/gan_digits.py) | a GAN that learns to draw handwritten digits |
 | [`check_digits.py`](./GANs%20from%20Scratch%20in%20PyTorch/code/check_digits.py) | checks if the fakes are copies, and if all ten digits appear (run `gan_digits.py` first) |
 
+## License
+
+The code is free for **noncommercial use**, such as learning, personal projects, teaching and research, under the [PolyForm Noncommercial License 1.0.0](LICENSE.md). Commercial use is not allowed without written permission.
+
+Copyright 2026 Peyman Shabani
+
 ## More
 
 New videos about machine learning and deep learning are on [YouTube](https://www.youtube.com/@CompVT). Questions and ideas are welcome in the comments of each video.
