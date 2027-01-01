@@ -7,6 +7,7 @@ The PyTorch code from the videos on the [CompVT YouTube channel](https://www.you
 | Topic | Video | Code |
 |---|---|---|
 | [Convolutional Neural Networks (CNNs)](#convolutional-neural-networks-cnns) | Coming soon | [Open](./Convolutional%20Neural%20Networks%20in%20PyTorch/code) |
+| [Reinforcement Learning (Q-Learning)](#reinforcement-learning-q-learning) | Coming soon | [Open](./Q-Learning%20in%20Python/code) |
 | [Diffusion Models](#diffusion-models) | Coming soon | [Open](./Diffusion%20Models%20in%20PyTorch/code) |
 | [U-Net and Image Segmentation](#u-net-and-image-segmentation) | Coming soon | [Open](./U-Net%20in%20PyTorch/code) |
 | [Decision Trees, Random Forests and Boosting](#decision-trees-random-forests-and-boosting) | Coming soon | [Open](./Decision%20Trees%2C%20Random%20Forests%20and%20Boosting%20in%20Python/code) |
@@ -59,6 +60,16 @@ Convolution and max pooling, first by hand, then in a full network for handwritt
 | [`look_inside.py`](./Convolutional%20Neural%20Networks%20in%20PyTorch/code/look_inside.py) | shows the feature maps of both layers (run `train_cnn.py` first) |
 | [`shift_test.py`](./Convolutional%20Neural%20Networks%20in%20PyTorch/code/shift_test.py) | moves the test digits and counts the mistakes again (run `train_cnn.py` first) |
 | [`train_moved.py`](./Convolutional%20Neural%20Networks%20in%20PyTorch/code/train_moved.py) | trains the convolutional network with moved digits |
+
+## Reinforcement Learning (Q-Learning)
+
+A mouse finds its way through a maze without any instructions, only by trying and by collecting rewards. It takes a few seconds on a normal computer.
+
+| File | What it does |
+|---|---|
+| [`maze.py`](./Q-Learning%20in%20Python/code/maze.py) | the maze and its rewards |
+| [`qlearning.py`](./Q-Learning%20in%20Python/code/qlearning.py) | Q-learning, from scratch |
+| [`run.py`](./Q-Learning%20in%20Python/code/run.py) | shows live how the mouse learns |
 
 ## Diffusion Models
 
