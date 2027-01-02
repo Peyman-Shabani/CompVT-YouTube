@@ -10,7 +10,7 @@ The PyTorch code from the videos on the [CompVT YouTube channel](https://www.you
 | [Reinforcement Learning (Q-Learning)](#reinforcement-learning-q-learning) | Coming soon | [Open](./Q-Learning%20in%20Python/code) |
 | [Diffusion Models](#diffusion-models) | Coming soon | [Open](./Diffusion%20Models%20in%20PyTorch/code) |
 | [U-Net and Image Segmentation](#u-net-and-image-segmentation) | Coming soon | [Open](./U-Net%20in%20PyTorch/code) |
-| [Decision Trees, Random Forests and Boosting](#decision-trees-random-forests-and-boosting) | Coming soon | [Open](./Decision%20Trees%2C%20Random%20Forests%20and%20Boosting%20in%20Python/code) |
+| [Decision Trees, Random Forests and Boosting](#decision-trees-random-forests-and-boosting) | [Watch](https://www.youtube.com/watch?v=27FrqIV6rSU) | [Open](./Decision%20Trees%2C%20Random%20Forests%20and%20Boosting%20in%20Python/code) |
 | [Batch and Layer Normalization](#batch-and-layer-normalization) | [Watch](https://www.youtube.com/watch?v=LGP1lVD3YYU) | [Open](./Normalization%20in%20PyTorch/code) |
 | [Dropout](#dropout) | [Watch](https://www.youtube.com/watch?v=q-JfagZlIbM) | [Open](./Dropout%20in%20PyTorch/code) |
 | [Physics + AI](#physics--ai) | [Watch](https://www.youtube.com/watch?v=mcbL6Q6dSK0) | [Open](./Physics%20%2B%20AI%20in%20PyTorch/code) |
@@ -94,6 +94,8 @@ One answer for every pixel of a picture. The U-Net is built from scratch, and tr
 | [`train.py`](./U-Net%20in%20PyTorch/code/train.py) | trains it with and without the bridges, live |
 
 ## Decision Trees, Random Forests and Boosting
+
+<a href="https://www.youtube.com/watch?v=27FrqIV6rSU"><img src="https://img.youtube.com/vi/27FrqIV6rSU/maxresdefault.jpg" alt="Video: Decision Trees, Random Forests and Boosting" width="480"></a>
 
 A decision tree written from scratch, and two ways to improve it with many trees: random forests, where the trees vote, and boosting, where each new tree fixes what is still wrong. All three are compared on real medical data.
 
